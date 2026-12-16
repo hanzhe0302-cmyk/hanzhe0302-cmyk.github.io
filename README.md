@@ -10,3 +10,4 @@
 - 部署：GitHub Actions（`.github/workflows/deploy.yml`）构建后推送到 `gh-pages` 分支，GitHub Pages 从该分支发布
 
 本仓库由 al-folio 模板裁剪而来，原模板的 MIT 许可证保留在 `LICENSE` 中。
+- 首页 selected publications 也有 Published / Preprints 两组：本地 `_includes/selected_papers.liquid` 覆盖了主题的 include，分别用 `@article[selected=true]` 与 `@misc[selected=true]` 查询

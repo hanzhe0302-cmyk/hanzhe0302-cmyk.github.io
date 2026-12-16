@@ -1,0 +1,16 @@
+<div class="publications">
+  {% capture _n_published %}{% bibliography_count --group_by none --query @article[selected=true] %}{% endcapture %}
+  {% capture _n_preprints %}{% bibliography_count --group_by none --query @misc[selected=true] %}{% endcapture %}
+  {% assign _n_published = _n_published | strip | plus: 0 %}
+  {% assign _n_preprints = _n_preprints | strip | plus: 0 %}
+
+  {% if _n_published > 0 %}
+    <h3>Published</h3>
+    {% bibliography --group_by none --query @article[selected=true] %}
+  {% endif %}
+
+  {% if _n_preprints > 0 %}
+    <h3>Preprints</h3>
+    {% bibliography --group_by none --query @misc[selected=true] %}
+  {% endif %}
+</div>
