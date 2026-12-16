@@ -14,7 +14,7 @@ profile:
     <p>Henan University</p>
     <p>Kaifeng, Henan, China</p>
 
-selected_papers: false # 有论文后改成 true，并在 papers.bib 里给想展示的条目加 selected = {true}
+selected_papers: true # 展示 papers.bib 中 selected = {true} 的条目
 social: true
 
 announcements:
