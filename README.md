@@ -1,0 +1,12 @@
+# Han Zhe — Academic Homepage
+
+韩喆（Han Zhe）的个人学术主页，基于 [al-folio](https://github.com/alshedivat/al-folio)（MIT）搭建。
+
+- 线上地址：<https://hanzhe0302-cmyk.github.io>
+- 论文列表：编辑 `_bibliography/papers.bib`，`publications` 页面由 jekyll-scholar 自动生成
+- 个人简介：`_pages/about.md`
+- 社交链接 / 邮箱：`_data/socials.yml`
+- 站点配置：`_config.yml`
+- 部署：GitHub Actions（`.github/workflows/deploy.yml`）构建后推送到 `gh-pages` 分支，GitHub Pages 从该分支发布
+
+本仓库由 al-folio 模板裁剪而来，原模板的 MIT 许可证保留在 `LICENSE` 中。
