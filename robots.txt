@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://hanzhe0302-cmyk.github.io/sitemap.xml
