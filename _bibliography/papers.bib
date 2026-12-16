@@ -4,12 +4,18 @@
 %% =====================================================================
 %% 论文列表：往下面加 BibTeX 条目，publications 页面会自动生成。
 %%
+%% 组织规则（与 _config.yml 的 scholar.group_by: type, year 配合）：
+%%   @article + journal  → 归类为 "Published"（已正式发表）
+%%   @misc    + note     → 归类为 "Preprints"（预印本）
+%%   两个分组内部按年份倒序。
+%%
 %% 常见字段：
 %%   selected = {true}      → 在首页"Selected publications"里展示
 %%   bibtex_show = {true}   → 显示 BibTeX 引用按钮
 %%   pdf = {文件名.pdf}     → 显示 PDF 按钮（文件放 assets/pdf/）
 %%   html = {链接}          → 摘要/期刊页面链接
 %%   arxiv = {编号}         → arXiv 链接
+%%   doi = {10.xxxx/...}    → DOI 按钮
 %%   preview = {图片名}     → 论文预览图（放 assets/img/publication_preview/）
 %%
 %% 注意：publications 页面只显示作者姓名匹配 _config.yml 中
@@ -18,47 +24,7 @@
 %% 摘要含 LaTeX 数学符号，未写入 abstract 字段（避免与 MathJax 冲突）。
 %% =====================================================================
 
-@article{han2026resolutionquivers,
-  title         = {{Resolution quivers and the QF-1 property of higher Auslander Nakayama algebras}},
-  author        = {Han, Zhe and Shen, Dawei and Zhou, Jiawei},
-  journal       = {arXiv preprint arXiv:2610.34716},
-  year          = {2026},
-  eprint        = {2610.34716},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.RT},
-  arxiv         = {2610.34716},
-  url           = {https://arxiv.org/abs/2610.34716},
-  selected      = {true},
-  bibtex_show   = {true}
-}
-
-@article{fan2026balancingflows,
-  title         = {{Balancing flows on total stability conditions for Dynkin quivers}},
-  author        = {Fan, Yu-Wei and Han, Zhe and Qiu, Yu and Wu, Dongjian and Zhang, Xiaoting and Zhang, Zhanwei},
-  journal       = {arXiv preprint arXiv:2612.18099},
-  year          = {2026},
-  eprint        = {2612.18099},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.RT},
-  arxiv         = {2612.18099},
-  url           = {https://arxiv.org/abs/2612.18099},
-  selected      = {true},
-  bibtex_show   = {true}
-}
-
-@article{han2026idealfiltrations,
-  title         = {{Ideal filtrations and stabilization in alternating HRS tilting}},
-  author        = {Han, Zhe and He, Ping},
-  journal       = {arXiv preprint arXiv:2610.14914},
-  year          = {2026},
-  eprint        = {2610.14914},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.RT},
-  arxiv         = {2610.14914},
-  url           = {https://arxiv.org/abs/2610.14914},
-  selected      = {true},
-  bibtex_show   = {true}
-}
+% ─────────────────────────── 已正式发表 ───────────────────────────
 
 @article{han2024clusterbraid,
   title         = {{Cluster braid groups of Coxeter-Dynkin diagrams}},
@@ -77,20 +43,6 @@
   bibtex_show   = {true}
 }
 
-@article{han2024serrefunctor,
-  title         = {{Serre functor and torsion pairs}},
-  author        = {Han, Zhe and He, Ping},
-  journal       = {arXiv preprint arXiv:2403.07252},
-  year          = {2024},
-  eprint        = {2403.07252},
-  archivePrefix = {arXiv},
-  primaryClass  = {math.RT},
-  arxiv         = {2403.07252},
-  url           = {https://arxiv.org/abs/2403.07252},
-  selected      = {true},
-  bibtex_show   = {true}
-}
-
 @article{chen2019derived,
   title         = {{Derived equivalences via HRS-tilting}},
   author        = {Chen, Xiao-Wu and Han, Zhe and Zhou, Yu},
@@ -104,6 +56,64 @@
   primaryClass  = {math.RT},
   arxiv         = {1804.05629},
   url           = {https://doi.org/10.1016/j.aim.2019.106749},
+  selected      = {true},
+  bibtex_show   = {true}
+}
+
+% ─────────────────────────── 预印本 ───────────────────────────
+
+@misc{han2026resolutionquivers,
+  title         = {{Resolution quivers and the QF-1 property of higher Auslander Nakayama algebras}},
+  author        = {Han, Zhe and Shen, Dawei and Zhou, Jiawei},
+  year          = {2026},
+  note          = {arXiv preprint arXiv:2610.34716},
+  eprint        = {2610.34716},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.RT},
+  arxiv         = {2610.34716},
+  url           = {https://arxiv.org/abs/2610.34716},
+  selected      = {true},
+  bibtex_show   = {true}
+}
+
+@misc{fan2026balancingflows,
+  title         = {{Balancing flows on total stability conditions for Dynkin quivers}},
+  author        = {Fan, Yu-Wei and Han, Zhe and Qiu, Yu and Wu, Dongjian and Zhang, Xiaoting and Zhang, Zhanwei},
+  year          = {2026},
+  note          = {arXiv preprint arXiv:2612.18099},
+  eprint        = {2612.18099},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.RT},
+  arxiv         = {2612.18099},
+  url           = {https://arxiv.org/abs/2612.18099},
+  selected      = {true},
+  bibtex_show   = {true}
+}
+
+@misc{han2026idealfiltrations,
+  title         = {{Ideal filtrations and stabilization in alternating HRS tilting}},
+  author        = {Han, Zhe and He, Ping},
+  year          = {2026},
+  note          = {arXiv preprint arXiv:2610.14914},
+  eprint        = {2610.14914},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.RT},
+  arxiv         = {2610.14914},
+  url           = {https://arxiv.org/abs/2610.14914},
+  selected      = {true},
+  bibtex_show   = {true}
+}
+
+@misc{han2024serrefunctor,
+  title         = {{Serre functor and torsion pairs}},
+  author        = {Han, Zhe and He, Ping},
+  year          = {2024},
+  note          = {arXiv preprint arXiv:2403.07252},
+  eprint        = {2403.07252},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.RT},
+  arxiv         = {2403.07252},
+  url           = {https://arxiv.org/abs/2403.07252},
   selected      = {true},
   bibtex_show   = {true}
 }
