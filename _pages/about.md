@@ -35,7 +35,7 @@ My research interests lie in **representation theory of algebras** and **stabili
 
 ## Contact
 
-- Email: [hanzhe0302@gmail.com](mailto:hanzhe0302@gmail.com)
+- Email: [zhehan@vip.henu.edu.cn](mailto:zhehan@vip.henu.edu.cn)
 - GitHub: [hanzhe0302-cmyk](https://github.com/hanzhe0302-cmyk)
 
 Publications and preprints are listed on the [publications]({{ site.baseurl }}/publications/) page.
