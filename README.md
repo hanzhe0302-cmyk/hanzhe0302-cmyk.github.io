@@ -11,3 +11,4 @@
 
 本仓库由 al-folio 模板裁剪而来，原模板的 MIT 许可证保留在 `LICENSE` 中。
 - 首页 selected publications 也有 Published / Preprints 两组：本地 `_includes/selected_papers.liquid` 覆盖了主题的 include，分别用 `@article[selected=true]` 与 `@misc[selected=true]` 查询
+- 邮箱保护：`_config.yml` 里 `protect_email: true` 会加载 al_email_protect 的 CSS/JS；本地 `_plugins/email_protect_hook.rb` 在渲染后把页面里所有 `mailto:` 锚点也一并改写（含 about.md 的联系方式和社交邮件图标），HTML 中不再出现完整地址
