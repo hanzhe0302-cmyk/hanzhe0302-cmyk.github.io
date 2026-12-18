@@ -346,10 +346,11 @@ scholar:
   # 先按条目类型分组（type），再按年份（year）；分组标题用 h2 / h3
   group_by: type, year
   group_order: ascending, descending
-  type_order: [article, misc]
+  type_order: [article, misc, unpublished]
   type_names:
     article: Published
     misc: Preprints
+    unpublished: Lecture Notes
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid

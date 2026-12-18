@@ -3,7 +3,7 @@
 韩喆（Han Zhe）的个人学术主页，基于 [al-folio](https://github.com/alshedivat/al-folio)（MIT）搭建。
 
 - 线上地址：<https://hanzhe0302-cmyk.github.io>
-- 论文列表：编辑 `_bibliography/papers.bib`；已发表用 `@article` + `journal`，预印本用 `@misc` + `note`，页面自动分成 Published / Preprints 两组（内部按年份倒序）
+- 论文列表：编辑 `_bibliography/papers.bib`；已发表用 `@article` + `journal`，预印本用 `@misc` + `note`，讲义用 `@unpublished` + `note`，页面自动分成 Published / Preprints / Lecture Notes 三组（内部按年份倒序）
 - 个人简介：`_pages/about.md`
 - 社交链接 / 邮箱：`_data/socials.yml`
 - 站点配置：`_config.yml`
